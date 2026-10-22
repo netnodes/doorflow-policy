@@ -63,7 +63,7 @@ The Materials are licensed only to you. You may not rent, lease, sub-license, se
 ### 5. Undertakings 
 You undertake to: 
 
-5.1ensure that, prior to use of the Materials by your employees or agents, all such parties are notified of this licence and the terms of this Agreement;    
+5.1	ensure that, prior to use of the Materials by your employees or agents, all such parties are notified of this licence and the terms of this Agreement;    
 
 5.2	reproduce and include `our copyright notice` (or such other party's copyright notice as specified on the Materials) on all and any copies of the Materials, including any partial copies of the Materials;   
 
@@ -120,7 +120,7 @@ You will comply with all applicable laws, rules, and regulations governing expor
 
 ### 13. General  
 
-13.1You agree that the Licensor shall have the right, after supplying undertakings as to confidentiality, to audit any computer system on which the Materials are installed in order to verify compliance with this software licence.    
+13.1	You agree that the Licensor shall have the right, after supplying undertakings as to confidentiality, to audit any computer system on which the Materials are installed in order to verify compliance with this software licence.    
 
 13.2	Each party irrevocably agrees that the courts of the country of registration of the Licensor, its subsidiary office, or reseller which issues an invoice for this licence, shall have exclusive jurisdiction to resolve any controversy or claim of whatever nature arising out of or in relation to this Agreement and the place of performance of this Agreement shall be that country and that the laws of that country shall govern such controversy or claim.  
 
