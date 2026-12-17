@@ -10,11 +10,9 @@ redirect_from:
 
 # Privacy Notice
 
-_Last updated: September 2026_
+Version 1, effective 2026-12-05
 
----
-
-## **Introduction**
+## Introduction
 
 This Privacy Notice explains how **NetNodes Limited** (“NetNodes”, “we”, “our”, “us”), trading as **DoorFlow**, collects, uses and protects personal information when you use our websites, applications and access control services (collectively, the “Services”).
 
@@ -22,19 +20,15 @@ This notice applies globally to users in the **UK, EU/EEA, the United States** a
 
 DoorFlow is used by organisations to control access to their buildings. When an organisation stores or manages information about its own people in DoorFlow, NetNodes acts as a **Data Processor** and that organisation is the **Data Controller**.
 
----
+## 1 Who We Are
 
-## 1. Who We Are
-
-NetNodes Limited is the Data Controller for data we collect directly - for example website usage, account registration and support enquiries.
+NetNodes Limited is the Data Controller for data we collect directly - for example website usage, account registration and support enquiries. Our registered office is Coed Y Dwr, Oldwalls, SA3 1HA, United Kingdom.
 
 DoorFlow customers are Data Controllers for the information they hold about their own cardholders, staff and visitors within DoorFlow.
 
 Our [Data Processing Agreement](https://policy.netnodes.net/dpa) governs our role as Processor, and our [sub-processors](https://policy.netnodes.net/subprocessors) are published on the corporate site.
 
----
-
-## 2. Information We Collect
+## 2 Information We Collect
 
 ### A. Information You Provide
 
@@ -44,11 +38,11 @@ Our [Data Processing Agreement](https://policy.netnodes.net/dpa) governs our rol
 
 **Payment information**
 
-- Handled by third-party payment processors. NetNodes does not store full payment card numbers.
+- Card payments are handled by our payment processor, Stripe. Card numbers never reach NetNodes' systems.
 
 **Communications**
 
-- Support messages, contact details, attachments, and confirmations that an email from us has been opened.
+- Support messages, contact details and attachments, and, where you've agreed to it, confirmations that an email from us has been opened.
 
 **Data entered by DoorFlow customers**
 
@@ -87,9 +81,7 @@ We rely on legitimate interests for this measurement. You can object at any time
 - Publicly available sources
 - An IP geolocation service, used by the call-back widget on our website to offer you a telephone number in your own country
 
----
-
-## 3. How We Use Information
+## 3 How We Use Information
 
 To:
 
@@ -106,9 +98,7 @@ Marketing communications are optional and require consent where the law requires
 
 Our staff may access customer data only in order to provide and support the Services, to prevent or address a service or technical problem, or where the law requires it.
 
----
-
-## 4. How We Share Information
+## 4 How We Share Information
 
 We may share personal data with:
 
@@ -120,9 +110,7 @@ We may share personal data with:
 
 **We do not, and never will,** sell personal data.
 
----
-
-## 5. Legal Basis for Processing
+## 5 Legal Basis for Processing
 
 May include:
 
@@ -134,9 +122,7 @@ May include:
 
 DoorFlow customers determine the lawful basis for their own use of cardholder data.
 
----
-
-## 6. Your Rights (UK/EU/EEA)
+## 6 Your Rights (UK/EU/EEA)
 
 You may have rights to access, correct, delete, object to, restrict or port your data.
 
@@ -148,9 +134,7 @@ You also have the right to complain to the Information Commissioner's Office, th
 
 **Automated decision-making.** We do not make decisions about you by automated means that produce legal effects or similarly significant effects, and we do not carry out profiling of that kind.
 
----
-
-## 7. Rights for California / US Users
+## 7 Rights for California / US Users
 
 We comply with relevant state-level privacy laws, including the CCPA and CPRA.
 
@@ -158,19 +142,11 @@ You may have rights to access or delete your data, to request information about 
 
 We **do not and never will** sell your data.
 
----
+## 8 International Transfers
 
-## 8. International Transfers
+Where personal data is transferred outside the UK or European Economic Area, we ensure appropriate safeguards such as the International Data Transfer Agreement, UK Addendum to the EU standard contractual clauses, encryption, or other legally recognised measures. You can request a copy of the safeguards that apply to a particular transfer by emailing **privacy@netnodes.net**.
 
-Transfers outside the UK and EEA are protected by:
-
-- Standard Contractual Clauses
-- Adequacy decisions
-- Additional safeguards where needed
-
----
-
-## 9. Security
+## 9 Security
 
 Security measures include:
 
@@ -179,12 +155,9 @@ Security measures include:
 - Multi-factor authentication
 - Infrastructure hardening
 - Logging and monitoring
-- Periodic penetration testing
 - Review controls over sub-processors
 
----
-
-## 10. Data Retention
+## 10 Data Retention
 
 We retain personal data only for as long as it is needed.
 
@@ -214,20 +187,14 @@ These are exceptions to deletion from active systems, not an extension of your r
 
 For more detail, see [How long DoorFlow keeps Activity data](https://kb.doorflow.com/articles/48053).
 
----
-
-## 11. Children's Privacy
+## 11 Children's Privacy
 
 DoorFlow is not intended for children under 16, or under the local minimum age where that is higher. We do not knowingly collect such information.
 
----
-
-## 12. Changes to This Notice
+## 12 Changes to This Notice
 
 We may update this notice from time to time. When we do, we will revise the “Last updated” date, and material changes will be communicated appropriately.
 
----
-
-## 13. Contact Us
+## 13 Contact Us
 
 If you have questions about this notice or about your personal data, please contact us at [privacy@netnodes.net](mailto:privacy@netnodes.net).
